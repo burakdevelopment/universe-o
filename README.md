@@ -6,7 +6,7 @@ The universe has galaxies that build billions of stars and set their brightness 
 
 The image below was computed from this model. It shows the Universe-O wormhole as seen from 2.5 throat radii away. The sky around it is our real sky, built from 109,400 catalogued stars. The spiral galaxy inside the throat sits in the other universe. Section 10 explains exactly how it was made.
 
-![Universe-O wormhole](Paralel%20Evren%20Wormhole.png)
+<img width="1080" height="1350" alt="image" src="https://github.com/user-attachments/assets/1ad95b1c-8b7e-4804-a58f-afd47e32f6be" />
 
 ## Contents
 
